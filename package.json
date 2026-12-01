@@ -1,0 +1,51 @@
+{
+  "name": "goods-transport-app",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "server": "node server/index.js",
+    "start": "node server/index.js",
+    "build": "vite build && tsc -p tsconfig.payments.json",
+    "build:payments": "tsc -p tsconfig.payments.json",
+    "typecheck": "tsc -p tsconfig.payments.json --noEmit",
+    "preview": "vite preview",
+    "test": "tsc -p tsconfig.payments.json && node scripts/run-tests.mjs",
+    "backup": "node server/scripts/runBackup.js",
+    "restore": "node server/scripts/restoreBackup.js"
+  },
+  "dependencies": {
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.9",
+    "express": "^5.3.0",
+    "google-auth-library": "^11.3.4",
+    "ioredis": "^6.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.475.0",
+    "pg": "8.23.1",
+    "qrcode": "^1.5.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-leaflet": "^5.0.0",
+    "react-router-dom": "^7.18.5",
+    "ws": "^8.22.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/cors": "2.8.19",
+    "@types/express": "5.0.6",
+    "@types/node": "26.6.11",
+    "@types/pg": "8.23.1",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.1.7",
+    "tsx": "^4.23.15",
+    "typescript": "7.0.2",
+    "vite": "^6.3.5"
+  }
+}

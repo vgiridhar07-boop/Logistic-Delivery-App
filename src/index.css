@@ -1,0 +1,104 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-signal-yellow: #FF7A00;
+  --color-on-signal-yellow: #0F172A;
+  --color-signal-yellow-tint: #FFF4E5;
+  --color-on-signal-yellow-tint: #0F172A;
+  --color-deep-obsidian: #0F172A;
+  --color-on-deep-obsidian: #FFFFFF;
+  --color-surface: #FFFFFF;
+  --color-on-surface: #0F172A;
+  --color-surface-secondary: #F8FAFC;
+  --color-on-surface-secondary: #0F172A;
+  --color-on-surface-muted: #475569;
+  --color-outline: #E2E8F0;
+  --color-pickup-emerald: #10B981;
+  --color-dropoff-coral: #EF4444;
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --swift-signal: #FF7A00;
+  --swift-signal-tint: #FFF4E5;
+  --swift-obsidian: #0F172A;
+  --swift-surface: #FFFFFF;
+  --swift-surface-secondary: #F8FAFC;
+  --swift-muted: #475569;
+  --swift-outline: #E2E8F0;
+  --swift-emerald: #10B981;
+  --swift-coral: #EF4444;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  background-color: var(--swift-surface);
+  color: var(--swift-obsidian);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: var(--swift-signal);
+  color: var(--swift-obsidian);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum' 1;
+}
+
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+  font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* SwiftLoad Package Weight Slider (Stitch Screen 2) */
+input[type='range'].swift-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: #E2E8F0;
+  outline: none;
+}
+
+input[type='range'].swift-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #FF7A00;
+  border: 2.5px solid #0F172A;
+  cursor: pointer;
+}
+
+input[type='range'].swift-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #FF7A00;
+  border: 2.5px solid #0F172A;
+  cursor: pointer;
+}
+
+/* Crisp custom scrollbars tuned to SwiftLoad tokens */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F8FAFC;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}

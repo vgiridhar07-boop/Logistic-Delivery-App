@@ -1,0 +1,93 @@
+/**
+ * Customer Portal Full-Viewport & Stacking Context Styles
+ * Enforces strict z-index scale:
+ * Map Canvas (1) < Controls (10) < Vehicle Dock (20) < Search Header (30) < Suggestions Portal (9999)
+ */
+
+.customer-portal-layout {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  background-color: #0f172a;
+}
+
+/* Full-Screen Map Container */
+.map-canvas-wrapper {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.map-container {
+  width: 100%;
+  height: 100%;
+}
+
+/* Leaflet Tile Pane Fix */
+.leaflet-container {
+  width: 100% !important;
+  height: 100% !important;
+  background: #0f172a !important;
+}
+
+/* Map Controls & Floating Action Buttons */
+.map-controls-dock {
+  position: absolute;
+  right: 16px;
+  top: 80px;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Vehicle Selection Bottom Sheet Dock */
+.vehicle-selector-dock {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  pointer-events: auto;
+}
+
+/* Pickup / Drop-Off Search Header & Input Card */
+.search-header-card {
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 32px);
+  max-width: 580px;
+  z-index: 30;
+  overflow: visible;
+  pointer-events: auto;
+}
+
+/* High-Priority Autocomplete Suggestions Pop-Up & Dropdown */
+.location-suggestions-popover,
+.pac-container {
+  z-index: 9999 !important;
+  pointer-events: auto !important;
+  position: fixed !important;
+  max-width: calc(100% - 16px) !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.25), 0 8px 10px -6px rgba(0, 0, 0, 0.2) !important;
+}
+
+@media (max-width: 640px) {
+  .search-header-card {
+    top: 8px;
+    width: calc(100% - 16px);
+  }
+  .vehicle-selector-dock {
+    max-height: 46dvh;
+    overflow-y: auto;
+  }
+}
+

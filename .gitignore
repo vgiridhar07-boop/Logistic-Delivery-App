@@ -1,0 +1,47 @@
+# Environment variables and secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Databases and journal files
+*.db
+*.db-shm
+*.db-wal
+server/db/*.db
+server/db/*.db-shm
+server/db/*.db-wal
+server/*.db
+server/*.db-shm
+server/*.db-wal
+
+# Encrypted database backups and archives
+server/backups/
+backups/
+*.enc
+*.tar.gz
+
+# Node.js dependencies & builds
+node_modules/
+dist/
+build/
+.cache/
+
+# OS and Editor files
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+.idea/
+.vscode/
+
+# Generated KMS keys, TypeScript payment dist, QA artifacts, and scratch files
+server/config/upi_gateway_kms.json
+server/config/*kms*.json
+server/payments_dist/
+qa-reports/
+*.xlsx
+temp_*.mjs
+tests/temp_*.mjs
+Untitled-*.n8n
